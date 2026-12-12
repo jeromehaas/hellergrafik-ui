@@ -22,7 +22,7 @@
         <address class="contact__address">
             <div class="contact__address__container">
                 <h2 class="contact__address__text">heller grafik GmbH</h2>
-                <p class="contact__address__text">Habsburgerstrasse 52 a</p>
+                <p class="contact__address__text">Habsburgerstrasse 52a</p>
                 <p class="contact__address__text">6003 Luzern</p>
             </div>
             <div class="contact__address__container">

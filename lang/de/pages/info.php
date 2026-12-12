@@ -99,10 +99,6 @@
                                         <td class="show-more-box__cell">Typografische Gestalterin EFA, SfG Bern und Biel</td>
                                     </tr>
                                     <tr class="show-more-box__row">
-                                        <td class="show-more-box__cell">2013 – 2014</td>
-                                        <td class="show-more-box__cell">Tagesklasse «Sehen und Gestalten», Gestaltungsschule Farbmühle, Luzern</td>
-                                    </tr>
-                                    <tr class="show-more-box__row">
                                         <td class="show-more-box__cell">2008 – 2012</td>
                                         <td class="show-more-box__cell">Polygrafin EFZ</td>
                                     </tr>
@@ -127,7 +123,7 @@
                 <div class="about__description">
                     <h2 class="about__title">
                         Melanie Knupp <br>
-                        Grafikerin
+                        Visuelle Gestalterin
                     </h2>
                     <div class="about__container">
                         <p class="about__text">

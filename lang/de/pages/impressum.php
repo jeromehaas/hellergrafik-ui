@@ -25,16 +25,16 @@
                     <p class="impressum__card__title">Kontaktadresse</p>
                     <a class="impressum__card__link default-link" href="mailto:isabel@hellergrafik.ch" tabindex="1">isabel@hellergrafik.ch</a><br>
                     <a class="impressum__card__link default-link" href="tel:0774052349" tabindex="2">077 405 23 49</a>
+                    <br /></br>
                     <p class="impressum__card__text">heller grafik GmbH</p>
-                    <br />
-                    <p class="impressum__card__text">Isabel Heller</p>
-                    <p class="impressum__card__text">Habsburgerstrasse 52 a</p>
+                    <p class="impressum__card__text">Habsburgerstrasse 52a</p>
                     <p class="impressum__card__text">6003 Luzern</p>
                 </address>
                 <address class="impressum__card impressum__conception">
                     <p class="impressum__card__title">Konzeption und Gestaltung</p>
+                    <p class="impressum__card__text">heller grafik GmbH</p>
                     <p class="impressum__card__text">Isabel Heller</p>
-                    <p class="impressum__card__text">Habsburgerstrasse 52 a</p>
+                    <p class="impressum__card__text">Habsburgerstrasse 52a</p>
                     <p class="impressum__card__text">6003 Luzern</p>
                 </address>
                 <address class="impressum__card impressum__realisation">
