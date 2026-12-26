@@ -39,7 +39,7 @@
             </div>
             <div class="cards">
                 <article class="card ">
-                    <p class="card__title">Meine Leistungen</p>
+                    <p class="card__title">Leistungen</p>
                     <ul class="card__list">
                         <li class="card__list-item"><h3>Branding</h3></li>
                         <li class="card__list-item"><h3>Brand Strategy</h3></li>
@@ -54,7 +54,7 @@
                     </ul>
                 </article>
                 <article class="card ">
-                    <p class="card__title">Meine Werte</p>
+                    <p class="card__title">Werte</p>
                     <ul class="card__list">
                         <li class="card__list-item"><h3>Ganzheitlich</h3></li>
                         <li class="card__list-item"><h3>Effektiv</h3></li>
